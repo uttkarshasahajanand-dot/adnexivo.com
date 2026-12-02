@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ax-bg: #ffffff;
+  --ax-panel: #ffffff;
+  --ax-line: #e2e8f0;
+  --ax-cyan: #22d3ee;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body {
+    @apply bg-ink-900 text-ink-200 font-sans antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 { @apply text-heading; letter-spacing: -0.015em; }
+  ::selection { background: #22d3ee; color: #07101f; }
+  :focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .ax-container { @apply mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8; }
+  .ax-section { @apply py-16 md:py-24; }
+  .ax-eyebrow { @apply font-mono text-[11px] sm:text-xs uppercase tracking-[0.18em] text-signal-ink; }
+  .ax-h1 { @apply text-4xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.08]; }
+  .ax-h2 { @apply text-2xl sm:text-3xl md:text-4xl font-bold leading-tight; }
+  .ax-lead { @apply text-base sm:text-lg text-ink-300 leading-relaxed; }
+  .ax-panel { @apply bg-ink-800 border border-ink-600 rounded-ax; }
+  .ax-panel-hover { @apply transition-colors duration-200 hover:border-signal/60 hover:bg-ink-700/70; }
+  .ax-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(8,145,178,0.09) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(8,145,178,0.09) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .ax-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-ax px-5 py-3 text-sm font-semibold transition duration-150 active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-signal;
+  }
+  .ax-btn-primary { @apply ax-btn bg-signal text-onsignal hover:bg-cyan-300; }
+  .ax-btn-ghost { @apply ax-btn border border-ink-500 text-heading hover:border-signal hover:text-signal-ink; }
+  .ax-btn-amber { @apply ax-btn bg-amber-signal text-onsignal hover:brightness-110; }
+  .ax-pill { @apply inline-flex items-center gap-1.5 rounded-ax border px-2 py-0.5 font-mono text-[11px] uppercase tracking-wider; }
+  .ax-pill-ok { @apply border-emerald-500/40 bg-emerald-500/10 text-emerald-700; }
+  .ax-pill-info { @apply border-signal/40 bg-signal/10 text-signal-ink; }
+  .ax-pill-warn { @apply border-amber-signal/40 bg-amber-signal/10 text-amber-700; }
+  .ax-input {
+    @apply w-full rounded-ax border border-ink-500 bg-ink-900 px-3.5 py-2.5 text-sm text-heading placeholder:text-ink-400 transition focus:border-signal focus:outline-none focus:ring-1 focus:ring-signal;
+  }
+  .ax-input[aria-invalid='true'] { @apply border-rose-400 focus:ring-rose-400 focus:border-rose-400; }
+  .ax-label { @apply mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-ink-300; }
+  .ax-error { @apply mt-1.5 text-xs text-rose-600; }
+  .ax-table { @apply w-full border-collapse text-left text-sm; }
+  .ax-table th { @apply border-b border-ink-500 px-4 py-3 font-mono text-[11px] font-medium uppercase tracking-wider text-ink-300; }
+  .ax-table td { @apply border-b border-ink-600 px-4 py-3.5 align-top; }
+  .ax-code { @apply overflow-x-auto rounded-ax border border-ink-600 bg-ink-850 p-4 font-mono text-[12.5px] leading-6 text-ink-200; }
+}
+
+@keyframes ax-pulse { 0%, 100% { opacity: 1 } 50% { opacity: .35 } }
+.ax-live-dot { animation: ax-pulse 2s ease-in-out infinite; }
+@keyframes ax-caret { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+.ax-caret { animation: ax-caret 1s steps(1) infinite; }

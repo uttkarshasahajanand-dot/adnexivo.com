@@ -1,0 +1,25 @@
+node_modules/
+/node_modules/
+.history
+.node_module
+# Build output and dependencies
+node_modules/
+dist/
+
+# Environment files, credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*
+
+# Logs and editor/OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
