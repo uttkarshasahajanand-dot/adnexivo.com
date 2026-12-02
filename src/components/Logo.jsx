@@ -14,18 +14,21 @@ export function LogoMark({ variant = 'light', size = 32, className = '' }) {
   )
 }
 
-export default function Logo({ variant = 'light', size = 32, className = '' }) {
-  const c = palettes[variant] || palettes.light
+// Brand logo: the designer-provided SVG (/image/adnexivo-logo.svg), shown at its native 4859:1196 proportions.
+// The size prop is kept from the old API; the image height is size * 1.25 and the width follows the aspect ratio.
+const LOGO_RATIO = 4859 / 1196
+
+export default function Logo({ size = 32, className = '' }) {
+  const height = Math.round(size * 1.25)
   return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`} aria-label="Adnexivo">
-      <LogoMark variant={variant} size={size} />
-      <span
-        aria-hidden="true"
-        className="font-sans font-bold leading-none tracking-[0.14em]"
-        style={{ color: c.ink, fontSize: size * 0.56 }}
-      >
-        ADNE<span style={{ color: c.accent }}>X</span>IVO
-      </span>
-    </span>
+    <img
+      src="/image/adnexivo-logo.svg"
+      alt="Adnexivo"
+      width={Math.round(height * LOGO_RATIO)}
+      height={height}
+      className={`block w-auto max-w-none ${className}`}
+      style={{ height }}
+      decoding="async"
+    />
   )
 }
