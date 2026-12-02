@@ -14,12 +14,12 @@ export function LogoMark({ variant = 'light', size = 32, className = '' }) {
   )
 }
 
-// Brand logo: the designer-provided SVG (/image/adnexivo-logo.svg), shown at its native 4859:1196 proportions.
-// The size prop is kept from the old API; the image height is size * 1.25 and the width follows the aspect ratio.
-const LOGO_RATIO = 4859 / 1196
+// Brand logo: the designer-provided SVG (/image/adnexivo-logo.svg), shown at its native 5322:922 proportions.
+// The size prop is kept from the old API; the image height is size * 1.1 and the width follows the aspect ratio.
+const LOGO_RATIO = 5322 / 922
 
 export default function Logo({ size = 32, className = '' }) {
-  const height = Math.round(size * 1.25)
+  const height = Math.round(size * 1.1)
   return (
     <img
       src="/image/adnexivo-logo.svg"

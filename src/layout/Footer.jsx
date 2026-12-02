@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Mail, Clock, MapPin, Phone } from 'lucide-react'
+import { Mail, Clock, Phone } from 'lucide-react'
 import Logo from '../components/Logo'
 import { O } from '../content/original'
 import { brand } from '../brand'
@@ -29,10 +29,6 @@ export default function Footer() {
                     <span key={h} className="block">{h}</span>
                   ))}
                 </span>
-              </li>
-              <li className="flex items-center gap-3">
-                <MapPin className="h-4 w-4 text-signal-ink" aria-hidden="true" />
-                <span>{O.footer.address}</span>
               </li>
             </ul>
           </div>

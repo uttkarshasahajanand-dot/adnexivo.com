@@ -14,6 +14,5 @@ export const brand = {
     { days: 'Mon-Fri', time: '9:00 AM - 6:00 PM' },
     { days: 'Sat', time: '10:00 AM - 4:00 PM' },
   ],
-  address: '531A Upper Cross Street, #04-95 Hong Lim Complex, Singapore-051531',
   demoNotice: 'Demo only - this form validates in your browser and does not send your details anywhere.',
 }

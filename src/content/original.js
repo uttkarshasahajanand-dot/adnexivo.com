@@ -1413,15 +1413,6 @@ export const O = {
         "description": "Send us an email anytime"
       },
       {
-        "title": "Address",
-        "details": [
-          "531A Upper Cross Street",
-          "#04-95 Hong Lim Complex",
-          "Singapore-051531"
-        ],
-        "description": "Visit our office"
-      },
-      {
         "title": "Business Hours",
         "details": [
           "Monday - Friday: 9:00 AM - 6:00 PM",
@@ -1469,11 +1460,6 @@ export const O = {
       "Digital Transformation"
     ],
     "submit": "Send Message",
-    "findUs": {
-      "title": "Find Us",
-      "map": "https://www.google.com/maps?q=531A%20Upper%20Cross%20Street%20%2304-95%20Hong%20Lim%20Complex%2C%20Singapore%20051531&output=embed",
-      "mapTitle": "Adnexivo Location"
-    },
     "followUs": "Follow Us",
     "quick": {
       "title": "Quick Response",
@@ -2507,7 +2493,6 @@ export const O = {
     "contactTitle": "Contact Info",
     "phone": "+91 xxxxxxxxxx",
     "email": "info@adnexivo.com",
-    "address": "Updating Soon",
     "hours": [
       "Mon-Fri: 9:00 AM - 6:00 PM",
       "Sat: 10:00 AM - 4:00 PM"

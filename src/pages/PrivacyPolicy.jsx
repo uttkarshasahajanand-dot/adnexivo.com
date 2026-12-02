@@ -33,7 +33,6 @@ export default function PrivacyPolicy() {
               <div className="ax-panel p-5 text-sm text-ink-200">
                 <p><strong>Email:</strong> <a className="text-signal-ink underline" href={`mailto:${brand.email}`}>{brand.email}</a></p>
                 <p className="mt-2"><strong>Phone:</strong> {O.privacy.phone}</p>
-                <p className="mt-2"><strong>Address:</strong> {brand.address}</p>
               </div>
             </section>
           </div>

@@ -1,4 +1,4 @@
-import { Mail, Clock, MapPin, Phone, Facebook, Twitter, Linkedin } from 'lucide-react'
+import { Mail, Clock, Phone, Facebook, Twitter, Linkedin } from 'lucide-react'
 import usePageTitle from '../hooks/usePageTitle'
 import { PageHero, Reveal, Accordion } from '../components/ui'
 import { Field, SuccessPanel, DemoNote } from '../components/forms'
@@ -6,7 +6,7 @@ import { useForm, v } from '../hooks/useForm'
 import { O } from '../content/original'
 import { contactFaqs } from '../content/site'
 
-const icons = { Phone, Email: Mail, Address: MapPin, 'Business Hours': Clock }
+const icons = { Phone, Email: Mail, 'Business Hours': Clock }
 const initial = { name: '', email: '', phone: '', company: '', topic: '', message: '' }
 const rules = {
   name: [v.required('Please enter your name.'), v.minLength(2)],
@@ -39,10 +39,6 @@ export default function Contact() {
                 </div>
               )
             })}
-            <div className="ax-panel overflow-hidden">
-              <h2 className="p-5 pb-3 font-semibold">{c.findUs.title}</h2>
-              <iframe title={c.findUs.mapTitle} src={c.findUs.map} loading="lazy" className="h-56 w-full border-0" />
-            </div>
             <div className="ax-panel p-5">
               <h2 className="font-semibold">{c.followUs}</h2>
               <div className="mt-3 flex gap-3">
