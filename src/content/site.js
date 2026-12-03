@@ -3,12 +3,11 @@ export const nav = [
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/service', children: true },
   { label: 'Career', to: '/career/career-openings' },
-  { label: 'Offer', to: '/offer' },
   { label: 'Contact', to: '/contact' },
 ]
 
 export const footerGroups = [
-  { title: 'Company', links: [{ label: 'About', to: '/about' }, { label: 'Career', to: '/career/career-openings' }, { label: 'Contact', to: '/contact' }, { label: 'Growth & Monetisation Blueprint', to: '/offer' }] },
+  { title: 'Company', links: [{ label: 'About', to: '/about' }, { label: 'Career', to: '/career/career-openings' }, { label: 'Contact', to: '/contact' }] },
   { title: 'Get started', links: [{ label: 'Request a Growth Quote', to: '/quote' }, { label: 'Search arbitrage quote', to: '/searcharbitragesquote' }, { label: 'Social media quote', to: '/socialmediamarketingquote' }, { label: 'Monetisation quote', to: '/monetisationquote' }] },
   { title: 'Legal', links: [{ label: 'Privacy Policy', to: '/privacy-policy' }] },
 ]
@@ -129,21 +128,6 @@ export const aboutValues = [
   }
 ]
 
-export const engagementModels = [
-  {
-    "name": "Starter",
-    "text": "$1,499/mo; Account setup; 3 experiments/mo; Monthly reporting"
-  },
-  {
-    "name": "Growth",
-    "text": "$3,999/mo; Multi-channel ads; 6 experiments/mo; Weekly reporting"
-  },
-  {
-    "name": "Scale",
-    "text": "Custom; 7-figure budgets; Advanced attribution; Dedicated squad"
-  }
-]
-
 export const comparison = {
   head: ['Area', 'Typical approach', 'The Adnexivo approach'],
   rows: [
@@ -179,21 +163,6 @@ export const contactFaqs = [
   {
     "q": "What technologies do you use?",
     "a": "We use modern, industry-standard technologies including React, Node.js, Python, AWS, and more. We choose the best technology stack for each specific project."
-  }
-]
-
-export const offerFaqs = [
-  {
-    "q": "How fast can we see results?",
-    "a": "Quick wins typically appear within 2–4 weeks via CRO and creative testing, while SEO compounds over 8–12 weeks."
-  },
-  {
-    "q": "Do you work with existing teams?",
-    "a": "Yes. We can act as your full growth squad or embed with your marketing and engineering teams."
-  },
-  {
-    "q": "How do you measure success?",
-    "a": "We align on north-star KPIs (ROAS, CAC/LTV, revenue per visitor) and build dashboards for transparent reporting."
   }
 ]
 

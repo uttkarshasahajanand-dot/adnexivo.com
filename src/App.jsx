@@ -9,7 +9,6 @@ import ServiceDetail from './pages/ServiceDetail'
 import Contact from './pages/Contact'
 import Career from './pages/Career'
 import CareerApply from './pages/CareerApply'
-import Offer from './pages/Offer'
 import PrivacyPolicy from './pages/PrivacyPolicy'
 import NotFound from './pages/NotFound'
 import QuoteForm from './components/QuoteForm'
@@ -43,7 +42,6 @@ export default function App() {
           <Route path="/searcharbitragesquote" element={<QuoteForm key="search-arbitrage" id="search-arbitrage" />} />
           <Route path="/socialmediamarketingquote" element={<QuoteForm key="social-media-marketing" id="social-media-marketing" />} />
           <Route path="/monetisationquote" element={<QuoteForm key="monetisation" id="monetisation" />} />
-          <Route path="/offer" element={<Offer />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

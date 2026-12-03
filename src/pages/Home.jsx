@@ -24,7 +24,7 @@ export default function Home() {
               Search Arbitrage, Social Media, Digital Marketing and Monetisation — executed by experts, measured daily, and optimized for ROAS, CPA and LTV.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link to="/offer" className="ax-btn-primary">
+              <Link to="/contact" className="ax-btn-primary">
                 Get Free Growth Audit <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link to="/service" className="ax-btn-ghost">
