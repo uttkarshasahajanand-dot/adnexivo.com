@@ -56,13 +56,13 @@ export function PageHero({ eyebrow, title, lead, children }) {
 
 export function Breadcrumb({ items }) {
   return (
-    <nav aria-label="Breadcrumb" className="mb-6 font-mono text-xs text-ink-300">
+    <nav aria-label="Breadcrumb" className="mb-4 font-mono text-xs text-ink-300 sm:mb-6">
       <ol className="flex flex-wrap items-center gap-2">
         {items.map((it, i) => (
           <li key={it.label} className="flex items-center gap-2">
             {i > 0 && <span aria-hidden="true">/</span>}
             {it.to ? (
-              <Link to={it.to} className="hover:text-signal-ink">
+              <Link to={it.to} className="inline-flex min-h-[2.25rem] items-center hover:text-signal-ink sm:min-h-0">
                 {it.label}
               </Link>
             ) : (

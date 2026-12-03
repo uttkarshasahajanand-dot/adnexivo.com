@@ -23,7 +23,7 @@ export default function NotFound() {
         </div>
         <ul className="mt-10 flex flex-wrap gap-2" aria-label="Popular pages">
           {services.map((s) => (
-            <li key={s.slug}><Link to={`/service/${s.slug}`} className="ax-pill ax-pill-info hover:bg-signal/20">{s.name}</Link></li>
+            <li key={s.slug}><Link to={`/service/${s.slug}`} className="ax-pill ax-pill-info min-h-[2.25rem] hover:bg-signal/20 sm:min-h-0">{s.name}</Link></li>
           ))}
         </ul>
       </div>
