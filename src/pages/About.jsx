@@ -24,7 +24,7 @@ export default function About() {
             </div>
           </Reveal>
           <Reveal delay={0.1} className="ax-panel overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=560&fit=crop" alt="Our Digital Marketing Team" loading="lazy" width="800" height="560" className="aspect-[10/7] w-full object-cover opacity-80" />
+            <img src="/images/adnexivo/partner-05.jpg" alt="Our Digital Marketing Team" loading="lazy" width="800" height="560" className="aspect-[10/7] w-full object-cover opacity-80" />
             <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-ink-600 p-4 font-mono text-[11px] uppercase tracking-wider text-ink-300">
               <span>{O.about.roas.value} {O.about.roas.label}</span>
               <span>{O.about.revenue.value} {O.about.revenue.label}</span>

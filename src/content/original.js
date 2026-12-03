@@ -13,8 +13,8 @@ export const O = {
         "title": "Sponsored",
         "note": "Ad space — 300x250",
         "label": "Learn More",
-        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=300&fit=crop",
-        "href": "/offer"
+        "image": "/images/adnexivo/banner-01.jpg",
+        "href": "/contact"
       },
       "cards": [
         {
@@ -26,7 +26,7 @@ export const O = {
             "Compliance & scrub protection",
             "Price‑map routing"
           ],
-          "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop",
+          "image": "/images/adnexivo/search-01.jpg",
           "link": "/service/search-arbitrage"
         },
         {
@@ -38,7 +38,7 @@ export const O = {
             "LinkedIn B2B lead gen",
             "Influencer & UGC"
           ],
-          "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=300&fit=crop",
+          "image": "/images/adnexivo/socialcard-01.jpg",
           "link": "/service/social-media-marketing"
         },
         {
@@ -50,7 +50,7 @@ export const O = {
             "Funnel Optimization",
             "Landing Pages"
           ],
-          "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
+          "image": "/images/adnexivo/analytics-01.jpg",
           "link": "/service"
         },
         {
@@ -62,7 +62,7 @@ export const O = {
             "Subscriptions & paywalls",
             "Yield analytics"
           ],
-          "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
+          "image": "/images/adnexivo/finance-01.jpg",
           "link": "/service/monetisation"
         },
         {
@@ -74,7 +74,7 @@ export const O = {
             "Lead gen funnels",
             "Affiliate & E‑com growth"
           ],
-          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
+          "image": "/images/adnexivo/digital-01.jpg",
           "link": "/service/digitalmarketing"
         },
         {
@@ -86,7 +86,7 @@ export const O = {
             "Viral Marketing",
             "Scaling Systems"
           ],
-          "image": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&h=300&fit=crop",
+          "image": "/images/adnexivo/growth-01.jpg",
           "link": "/service"
         }
       ]
@@ -107,22 +107,22 @@ export const O = {
       {
         "title": "Paid Media",
         "description": "ROAS‑driven campaigns on Google, Meta and LinkedIn with continuous creative testing.",
-        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&h=200&fit=crop"
+        "image": "/images/adnexivo/analytics-02.jpg"
       },
       {
         "title": "SEO Growth",
         "description": "Technical fixes, topical maps and content velocity to capture high‑intent demand.",
-        "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=300&h=200&fit=crop"
+        "image": "/images/adnexivo/search-02.jpg"
       },
       {
         "title": "CRO & Experimentation",
         "description": "A/B tests, funnel analysis and UX improvements for higher conversion rates.",
-        "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=300&h=200&fit=crop"
+        "image": "/images/adnexivo/finance-02.jpg"
       },
       {
         "title": "Affiliate Monetisation",
         "description": "Partner sourcing, payout optimization and tracking to add incremental revenue.",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop"
+        "image": "/images/adnexivo/digital-02.jpg"
       }
     ],
     "stories": {
@@ -249,21 +249,21 @@ export const O = {
         "name": "Sarah Johnson",
         "role": "CEO & Founder",
         "expertise": "Digital Strategy & Growth",
-        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&fit=crop",
+        "image": "/images/adnexivo/woman-01.jpg",
         "description": "15+ years in digital marketing, former Google Ads strategist"
       },
       {
         "name": "Michael Chen",
         "role": "CTO",
         "expertise": "Technical Innovation",
-        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop",
+        "image": "/images/adnexivo/man-01.jpg",
         "description": "Expert in marketing automation and analytics platforms"
       },
       {
         "name": "Emily Rodriguez",
         "role": "Head of Growth",
         "expertise": "Performance Marketing",
-        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop",
+        "image": "/images/adnexivo/woman-02.jpg",
         "description": "Specialized in paid media and conversion optimization"
       }
     ],
@@ -336,8 +336,8 @@ export const O = {
       "title": "Sponsored",
       "note": "Ad space — 300x250",
       "label": "Learn More",
-      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=300&fit=crop",
-      "href": "/offer"
+      "image": "/images/adnexivo/banner-01.jpg",
+      "href": "/contact"
     },
     "cards": [
       {
@@ -352,7 +352,7 @@ export const O = {
           "LTV-driven optimizations"
         ],
         "price": "Custom rev-share / fixed + performance",
-        "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop",
+        "image": "/images/adnexivo/search-01.jpg",
         "link": "/service/search-arbitrage"
       },
       {
@@ -367,7 +367,7 @@ export const O = {
           "Analytics & Reporting"
         ],
         "price": "Starting from $3,000/month",
-        "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=300&fit=crop",
+        "image": "/images/adnexivo/socialcard-01.jpg",
         "link": "/service/social-media-marketing"
       },
       {
@@ -382,8 +382,8 @@ export const O = {
           "ROI Improvement"
         ],
         "price": "Starting from $2,000/month",
-        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
-        "link": "/service/conversion-optimization"
+        "image": "/images/adnexivo/analytics-01.jpg",
+        "link": "/service/digitalmarketing"
       },
       {
         "title": "Revenue Monetization",
@@ -397,7 +397,7 @@ export const O = {
           "Monetization Strategy"
         ],
         "price": "Starting from $2,500/month",
-        "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
+        "image": "/images/adnexivo/finance-01.jpg",
         "link": "/service/monetisation"
       },
       {
@@ -412,7 +412,7 @@ export const O = {
           "Performance Monitoring"
         ],
         "price": "Starting from $1,500/month",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
+        "image": "/images/adnexivo/digital-01.jpg",
         "link": "/service/digitalmarketing"
       },
       {
@@ -427,8 +427,8 @@ export const O = {
           "Performance Optimization"
         ],
         "price": "Starting from $4,000/month",
-        "image": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&h=300&fit=crop",
-        "link": "/service/growth-marketing"
+        "image": "/images/adnexivo/growth-01.jpg",
+        "link": "/service/digitalmarketing"
       }
     ],
     "learn": "Learn More",
@@ -585,7 +585,7 @@ export const O = {
                 "RPM experiments",
                 "Scrub protection"
               ],
-              "img": "https://images.unsplash.com/photo-1523966211575-eb4a01e7dd51?q=80&w=800&auto=format&fit=crop"
+              "img": "/images/adnexivo/partner-01.jpg"
             },
             {
               "title": "🔁 Rsoc",
@@ -594,7 +594,7 @@ export const O = {
                 "Compliance filtering",
                 "Bid shading"
               ],
-              "img": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=800&auto=format&fit=crop"
+              "img": "/images/adnexivo/partner-02.jpg"
             },
             {
               "title": "🔍 Afs (AdSense for Search)",
@@ -603,7 +603,7 @@ export const O = {
                 "Brand safety",
                 "Server‑side metrics"
               ],
-              "img": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop"
+              "img": "/images/adnexivo/partner-03.jpg"
             },
             {
               "title": "🧭 Yahoo + Bing",
@@ -612,7 +612,7 @@ export const O = {
                 "Marketplace routing",
                 "Latency control"
               ],
-              "img": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop"
+              "img": "/images/adnexivo/partner-04.jpg"
             }
           ]
         },
@@ -622,17 +622,17 @@ export const O = {
             {
               "title": "🛒 Acquire",
               "desc": "Buy undervalued clicks from multiple sources with smart budgets and rules.",
-              "img": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?q=80&w=1000&auto=format&fit=crop"
+              "img": "/images/adnexivo/acquire-01.jpg"
             },
             {
               "title": "🔀 Route",
               "desc": "Match queries to the best-paying partner in real time using our price map.",
-              "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000&auto=format&fit=crop"
+              "img": "/images/adnexivo/route-01.jpg"
             },
             {
               "title": "💸 Monetize",
               "desc": "Serve compliant results and high‑RPM formats; measure, learn, and iterate.",
-              "img": "https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1000&auto=format&fit=crop"
+              "img": "/images/adnexivo/monetize-01.jpg"
             }
           ]
         },
@@ -746,7 +746,7 @@ export const O = {
                 "CAPI integration for enhanced conversion tracking",
                 "Facebook Gaming monetization for content creators"
               ],
-              "img": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=1200&auto=format&fit=crop"
+              "img": "/images/adnexivo/playbook-01.jpg"
             },
             {
               "title": "TikTok",
@@ -760,7 +760,7 @@ export const O = {
                 "TikTok LIVE gifts and virtual coins monetization",
                 "Product showcase videos with direct purchase links"
               ],
-              "img": "https://images.unsplash.com/photo-1611605698335-8b1569810432?q=80&w=1200&auto=format&fit=crop"
+              "img": "/images/adnexivo/playbook-02.jpg"
             },
             {
               "title": "Snapchat",
@@ -774,7 +774,7 @@ export const O = {
                 "Snapchat Games advertising integration",
                 "Snap Map location-based advertising"
               ],
-              "img": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop"
+              "img": "/images/adnexivo/playbook-03.jpg"
             },
             {
               "title": "LinkedIn",
@@ -788,7 +788,7 @@ export const O = {
                 "LinkedIn Creator Accelerator Program",
                 "LinkedIn Marketing Solutions for B2B growth"
               ],
-              "img": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=1200&auto=format&fit=crop"
+              "img": "/images/adnexivo/playbook-04.jpg"
             },
             {
               "title": "Twitter (X)",
@@ -802,7 +802,7 @@ export const O = {
                 "Twitter Moments sponsorship opportunities",
                 "Twitter Live streaming with monetization features"
               ],
-              "img": "https://images.unsplash.com/photo-1545235617-9465d2a55698?q=80&w=1200&auto=format&fit=crop"
+              "img": "/images/adnexivo/playbook-05.jpg"
             }
           ]
         },

@@ -1,5 +1,6 @@
 import { Mail, Clock, Phone, Facebook, Twitter, Linkedin } from 'lucide-react'
 import usePageTitle from '../hooks/usePageTitle'
+import ContactMap from '../components/ContactMap'
 import { PageHero, Reveal, Accordion } from '../components/ui'
 import { Field, SuccessPanel, DemoNote } from '../components/forms'
 import { useForm, v } from '../hooks/useForm'
@@ -39,6 +40,10 @@ export default function Contact() {
                 </div>
               )
             })}
+            <div className="ax-panel p-5">
+              <h2 className="font-semibold">Find Us</h2>
+              <ContactMap className="mt-3 rounded-ax border border-ink-500" />
+            </div>
             <div className="ax-panel p-5">
               <h2 className="font-semibold">{c.followUs}</h2>
               <div className="mt-3 flex gap-3">

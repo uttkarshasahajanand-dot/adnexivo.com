@@ -74,7 +74,7 @@ export const services = [
         "a": "Access to your analytics and ad accounts, details of your monetisation partners, and the sites or pages you want to use."
       }
     ],
-    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&h=600&fit=crop"
+    "image": "/images/adnexivo/digital-03.jpg"
   },
   {
     "slug": "social-media-marketing",
@@ -151,7 +151,7 @@ export const services = [
         "a": "Yes. We align themes so organic posts help validate hooks that paid then amplifies."
       }
     ],
-    "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=900&h=600&fit=crop"
+    "image": "/images/adnexivo/socialcard-02.jpg"
   },
   {
     "slug": "monetisation",
@@ -223,7 +223,7 @@ export const services = [
         "a": "We design around your consent setup and recommend you confirm requirements with your own legal advisers."
       }
     ],
-    "image": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=900&h=600&fit=crop"
+    "image": "/images/adnexivo/growth-02.jpg"
   },
   {
     "slug": "digitalmarketing",
@@ -304,7 +304,7 @@ export const services = [
         "a": "A short written review with the key movements, the reasons we believe they happened and the actions we propose next."
       }
     ],
-    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&h=600&fit=crop"
+    "image": "/images/adnexivo/analytics-03.jpg"
   }
 ]
 
